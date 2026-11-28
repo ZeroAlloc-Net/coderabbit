@@ -39,6 +39,10 @@ reviews:
   auto_review:
     enabled: true
     drafts: false
+    # The hourly review allowance is per developer and each reviewed push
+    # takes one. Review a PR automatically when it opens; review a later
+    # push only after an `@coderabbitai review` comment.
+    auto_incremental_review: false
     # Stacked PRs target a feature branch; review those too, not only the
     # default branch.
     base_branches:
